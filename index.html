@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marukurthi Siva Durga Prasad — Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Scan line ambient effect -->
+<div class="scan-overlay" aria-hidden="true"></div>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-logo">SDP<span class="dot">.</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#summary" data-frame="00">Summary</a></li>
+      <li><a href="#skills" data-frame="01">Skills</a></li>
+      <li><a href="#projects" data-frame="02">Projects</a></li>
+      <li><a href="#experience" data-frame="03">Experience</a></li>
+      <li><a href="#education" data-frame="04">Education</a></li>
+      <li><a href="#certs" data-frame="05">Certs</a></li>
+      <li><a href="#contact" class="nav-cta">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="hero-grid" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <div class="detect-frame hero-frame" aria-hidden="true">
+      <span class="corner tl"></span><span class="corner tr"></span>
+      <span class="corner bl"></span><span class="corner br"></span>
+      <span class="detect-tag">SUBJECT_LOCKED <em>conf 0.99</em></span>
+    </div>
+
+    <p class="eyebrow"><span class="blink">●</span> AVAILABLE FOR INTERNSHIPS · TADEPALLIGUDEM, IN</p>
+    <h1 class="hero-title">
+      Marukurthi Siva<br>Durga Prasad
+    </h1>
+    <p class="hero-role">Full‑Stack Developer <span class="sep">/</span> Machine Learning Engineer</p>
+    <p class="hero-desc">
+      B.Tech CSE student at NIT Andhra Pradesh building AI‑powered systems —
+      from real‑time face recognition security to Kafka‑driven transaction
+      pipelines. I like software that watches, decides, and reacts.
+    </p>
+
+    <div class="hero-actions">
+      <a href="mailto:sivadp2004@gmail.com" class="btn btn-primary">Send an email</a>
+      <a href="#projects" class="btn btn-ghost">View projects →</a>
+    </div>
+
+    <div class="hero-meta">
+      <a href="tel:+919491013866" class="meta-item">+91‑9491013866</a>
+      <a href="https://github.com" target="_blank" rel="noopener" class="meta-item">GitHub ↗</a>
+      <a href="https://linkedin.com" target="_blank" rel="noopener" class="meta-item">LinkedIn ↗</a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ SUMMARY ============ -->
+<section class="section" id="summary">
+  <div class="section-inner">
+    <p class="frame-label">// 00 — summary</p>
+    <p class="lead">
+      Aspiring engineer with hands‑on experience in full‑stack development and
+      machine learning. Completed the JP Morgan Chase Software Engineering
+      Virtual Experience, implementing a Kafka‑based transaction pipeline.
+      Built an AI‑powered room security system integrating DeepFace, LLM
+      escalation, and Gradio. Now seeking internship opportunities in
+      software development and AI.
+    </p>
+  </div>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section class="section alt" id="skills">
+  <div class="section-inner">
+    <p class="frame-label">// 01 — technical skills</p>
+    <h2 class="section-title">What I build with</h2>
+
+    <div class="skills-grid">
+      <div class="skill-card">
+        <span class="skill-index">01</span>
+        <h3>Languages</h3>
+        <p>C · Java · Python</p>
+      </div>
+      <div class="skill-card">
+        <span class="skill-index">02</span>
+        <h3>CS Fundamentals</h3>
+        <p>OOP · DBMS · Operating Systems · Data Structures &amp; Algorithms</p>
+      </div>
+      <div class="skill-card">
+        <span class="skill-index">03</span>
+        <h3>Web Backend</h3>
+        <p>HTML · CSS · JavaScript · Node.js · Express.js · React.js · REST APIs · Spring Boot</p>
+      </div>
+      <div class="skill-card">
+        <span class="skill-index">04</span>
+        <h3>Databases</h3>
+        <p>PostgreSQL · MongoDB</p>
+      </div>
+      <div class="skill-card">
+        <span class="skill-index">05</span>
+        <h3>Specialisation</h3>
+        <p>Machine Learning · Artificial Intelligence</p>
+      </div>
+      <div class="skill-card">
+        <span class="skill-index">06</span>
+        <h3>Tools</h3>
+        <p>Git · VS Code · IntelliJ IDEA · Maven</p>
+      </div>
+    </div>
+
+    <div class="soft-skills">
+      <span>Teamwork &amp; Collaboration</span>
+      <span>Effective Communication</span>
+      <span>Problem‑solving &amp; Critical Thinking</span>
+      <span>Adaptability &amp; Time Management</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="section" id="projects">
+  <div class="section-inner">
+    <p class="frame-label">// 02 — projects</p>
+    <h2 class="section-title">Selected projects</h2>
+
+    <article class="project-card">
+      <div class="project-head">
+        <div>
+          <h3>AI Room Guard — Face Recognition &amp; Escalation</h3>
+          <p class="project-stack">Python · DeepFace · MediaPipe · OpenCV · SpeechRecognition · Google Gemini API · Gradio</p>
+        </div>
+        <span class="project-date">2026</span>
+      </div>
+      <ul class="project-points">
+        <li>Built a voice‑activated security system using Google ASR to toggle guard mode; achieved face recognition accuracy of 0.75 with FRR of 0.09 using DeepFace (Facenet) and cosine similarity.</li>
+        <li>Designed a timed LLM‑powered escalation pipeline (Gemini API + gTTS) with automated SMTP email alerts; escalation system achieved F1 score of 1.00 and MTTE of 0.85s.</li>
+        <li>Deployed a Gradio web interface with animated bounding box output and a shareable public URL.</li>
+      </ul>
+      <div class="detect-frame project-tag" aria-hidden="true">
+        <span class="corner tl"></span><span class="corner tr"></span>
+        <span class="corner bl"></span><span class="corner br"></span>
+        <span class="detect-tag">FACE_MATCH <em>0.75 acc</em></span>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <div class="project-head">
+        <div>
+          <h3>CampusMart — College Student Marketplace</h3>
+          <p class="project-stack">React.js · Node.js · Express.js · MongoDB · Razorpay API · JWT · Cloudinary</p>
+        </div>
+        <span class="project-date">2025</span>
+      </div>
+      <ul class="project-points">
+        <li>Built a full‑stack buy/sell marketplace for college students to list, browse, and purchase second‑hand items with image uploads handled via Cloudinary.</li>
+        <li>Integrated Razorpay payment gateway for secure transactions; implemented JWT authentication, seller/buyer roles, and order tracking with status updates.</li>
+        <li>Designed RESTful APIs for product listings, search with category filters, and order management; added a review and rating system for sellers.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<!-- ============ EXPERIENCE ============ -->
+<section class="section alt" id="experience">
+  <div class="section-inner">
+    <p class="frame-label">// 03 — virtual experience</p>
+    <h2 class="section-title">Experience</h2>
+
+    <div class="exp-row">
+      <div class="exp-when">
+        <span class="exp-date">April 2026</span>
+      </div>
+      <div class="exp-body">
+        <h3>JPMorgan Chase Software Engineering Job Simulation</h3>
+        <p class="project-stack">Java · Spring Boot · Kafka · REST APIs · Spring Data JPA · Maven · SQL</p>
+        <ul class="project-points">
+          <li>Built a Spring Boot microservice to consume and process high‑volume transaction messages using Kafka.</li>
+          <li>Implemented transaction validation and persistence logic using Spring Data JPA with an H2 SQL database.</li>
+          <li>Integrated external REST APIs to process transaction incentives within application workflows.</li>
+          <li>Developed REST endpoints for querying user balances and returning JSON responses.</li>
+          <li>Tested and debugged application behavior using Maven test suites and debugger‑driven inspection.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ EDUCATION ============ -->
+<section class="section" id="education">
+  <div class="section-inner">
+    <p class="frame-label">// 04 — education</p>
+    <h2 class="section-title">Education</h2>
+
+    <div class="edu-list">
+      <div class="edu-row">
+        <div class="edu-main">
+          <h3>NIT Andhra Pradesh</h3>
+          <p>B.Tech in Computer Science and Engineering</p>
+        </div>
+        <span class="edu-date">2023 – 2027</span>
+      </div>
+      <div class="edu-row">
+        <div class="edu-main">
+          <h3>A.K.R.G Junior College</h3>
+          <p>Board of Intermediate Education · 92.9%</p>
+        </div>
+        <span class="edu-date">2020 – 2022</span>
+      </div>
+      <div class="edu-row">
+        <div class="edu-main">
+          <h3>Z.P.P.H School</h3>
+          <p>Board of Secondary Education · 94.33%</p>
+        </div>
+        <span class="edu-date">2019 – 2020</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CERTIFICATIONS ============ -->
+<section class="section alt" id="certs">
+  <div class="section-inner">
+    <p class="frame-label">// 05 — certifications</p>
+    <h2 class="section-title">Certifications</h2>
+
+    <div class="cert-grid">
+      <div class="cert-card">
+        <h3>JP Morgan Chase Software Engineering Virtual Experience</h3>
+        <p>Forage (2026) — Kafka integration, DB persistence, REST API, incentive API.</p>
+      </div>
+      <div class="cert-card">
+        <h3>Supervised ML: Regression and Classification</h3>
+        <p>Coursera, DeepLearning.AI &amp; Stanford (2025) — Andrew Ng.</p>
+      </div>
+      <div class="cert-card">
+        <h3>Deep Learning for Developers</h3>
+        <p>Infosys Springboard.</p>
+      </div>
+      <div class="cert-card">
+        <h3>Prompt Engineering</h3>
+        <p>Infosys Springboard.</p>
+      </div>
+      <div class="cert-card">
+        <h3>OpenAI GPT‑3 for Developers</h3>
+        <p>Infosys Springboard.</p>
+      </div>
+      <div class="cert-card">
+        <h3>Principles of Generative AI</h3>
+        <p>Infosys Springboard.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="section contact" id="contact">
+  <div class="section-inner">
+    <div class="detect-frame contact-frame" aria-hidden="true">
+      <span class="corner tl"></span><span class="corner tr"></span>
+      <span class="corner bl"></span><span class="corner br"></span>
+    </div>
+    <p class="frame-label">// 06 — contact</p>
+    <h2 class="section-title">Let's build something</h2>
+    <p class="lead">
+      Open to internships in software development and AI. The fastest way
+      to reach me is email — I usually reply within a day.
+    </p>
+    <div class="hero-actions">
+      <a href="mailto:sivadp2004@gmail.com" class="btn btn-primary">sivadp2004@gmail.com</a>
+      <a href="tel:+919491013866" class="btn btn-ghost">+91‑9491013866</a>
+    </div>
+    <div class="hero-meta">
+      <a href="https://github.com" target="_blank" rel="noopener" class="meta-item">GitHub ↗</a>
+      <a href="https://linkedin.com" target="_blank" rel="noopener" class="meta-item">LinkedIn ↗</a>
+      <span class="meta-item">Tadepalligudem, Andhra Pradesh, IN</span>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p>Built by Siva Durga Prasad · <span id="year"></span></p>
+  <button class="to-top" id="toTop" aria-label="Back to top">↑ top</button>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
